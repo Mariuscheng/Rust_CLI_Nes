@@ -1,0 +1,23 @@
+[package]
+name = "rust_cli"
+version = "0.1.0"
+edition = "2024"
+description = "A Ratatui CLI application"
+
+[dependencies]
+color-eyre = "0.6.5"
+crossterm = "0.29.0"
+ratatui = "0.30.2"
+nes_core = { path = "nes_core" }
+ratatui-image = { version = "12.0.0", default-features = false, features = ["crossterm"] }
+image = "0.25.10"
+rodio = "0.20"
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+strip = true
