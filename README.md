@@ -1,1 +1,5 @@
-# Rust_CLI_Nes
+## Rust_CLI_Nes
+
+This is Rust CLI NES Emulator for Mario. I use A.I Mentor and Code Review.
+
+
